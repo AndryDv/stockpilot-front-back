@@ -55,7 +55,7 @@ import { join } from 'path';
           Client,
           Article
         ],
-        synchronize: false,
+        synchronize: true,
         // migrationsRun: true
       })
     }),
