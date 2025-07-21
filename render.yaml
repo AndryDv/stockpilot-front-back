@@ -16,7 +16,7 @@ services:
       - key: DB_USER
         value: andry96
       - key: DB_PASS
-        value: ""
+        value: andrydev0912
       - key: DB_NAME
         value: stockpilot
       - key: JWT_SECRET
