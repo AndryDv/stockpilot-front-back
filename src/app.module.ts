@@ -39,7 +39,7 @@ import { join } from 'path';
       imports: [ConfigModule],
       inject: [ConfigService],
       useFactory: (configService: ConfigService) => ({
-        type: configService.get<"mysql" | "mariadb">("DB_TYPE"),
+        type: configService.get<"mysql">("DB_TYPE"),
         host: configService.get<string>("DB_HOST"),
         port: configService.get<number>("DB_PORT"),
         username: configService.get<string>("DB_USER"),
@@ -55,7 +55,7 @@ import { join } from 'path';
           Client,
           Article
         ],
-        synchronize: false,
+        synchronize: true,
         // migrationsRun: true
       })
     }),
