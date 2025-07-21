@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: stockpilot-api
+    env: node
+    plan: free
+    buildCommand: npm install && npm run build
+    startCommand: node dist/main.js
+    envVars:
+      - key: PORT
+        value: 3000
