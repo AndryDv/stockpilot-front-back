@@ -1,5 +1,5 @@
 import React, { useEffect } from "react"
-import "../assets/css/client/addClient.scss"
+import "../assets/css/client/addclient.scss"
 import { Icon } from "@iconify/react"
 import { useDispatch } from "react-redux"
 import { AppDispatch, RootState } from "../redux/store"
