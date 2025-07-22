@@ -1,6 +1,6 @@
 import React, { useEffect } from "react";
 import { Icon } from "@iconify/react";
-import "../../public/assets/css/header/header.scss"
+import "../assets/css/header/header.scss"
 import Notifications from "./Notifications";
 import UserProfile from "./UserProfile";
 

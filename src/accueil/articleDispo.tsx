@@ -1,4 +1,4 @@
-import "../../public/assets/css/accueil/articleDispo.scss"
+import "../assets/css/accueil/articleDispo.scss"
 import DownIcone from "../assets/icon/downIcone";
 import CardArticle from "../product/cardArticles";
 import { Swiper, SwiperRef, SwiperSlide  } from "swiper/react"

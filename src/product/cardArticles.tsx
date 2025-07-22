@@ -1,4 +1,4 @@
-import "../../public/assets/css/product/cardArticle.scss"
+import "../assets/css/product/cardArticle.scss"
 import { Icon } from "@iconify/react/dist/iconify.js"
 import { APP_URL, Images } from "../../process.env"
 import UserIcone from "../assets/icon/userIcone"

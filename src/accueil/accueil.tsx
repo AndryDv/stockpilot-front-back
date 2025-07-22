@@ -1,5 +1,5 @@
 import React, { useEffect } from "react"
-import "../../public/assets/css/accueil/accueil.scss"
+import "../assets/css/accueil/accueil.scss"
 import ContentStat from "./contentStat"
 import DernierCom from "./dernierCom"
 import ArticleDispo from "./articleDispo"

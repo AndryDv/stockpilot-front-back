@@ -1,4 +1,4 @@
-import "../../public/assets/css/profil/editCompte.scss"
+import "../assets/css/profil/editCompte.scss"
 import { Icon } from "@iconify/react/dist/iconify.js"
 import { FieldValues, useForm } from "react-hook-form"
 import EmailIcone from "../assets/icon/email"

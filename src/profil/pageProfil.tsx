@@ -1,4 +1,4 @@
-import "../../public/assets/css/profil/pageProfil.scss"
+import "../assets/css/profil/pageProfil.scss"
 import { Outlet } from "react-router-dom"
 import HeadProfil from "./headProfil"
 

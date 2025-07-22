@@ -1,6 +1,6 @@
 import React, { useEffect } from "react";
 import { Icon } from "@iconify/react"
-import "../../public/assets/css/commande/commande.scss"
+import "../assets/css/commande/commande.scss"
 import { useDispatch } from "react-redux";
 import { AppDispatch, RootState } from "../redux/store";
 import { useSelector } from "react-redux";

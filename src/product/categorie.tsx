@@ -1,5 +1,5 @@
 import { useDispatch } from "react-redux"
-import "../../public/assets/css/product/categorie.scss"
+import "../assets/css/product/categorie.scss"
 import { Icon } from "@iconify/react"
 import { AppDispatch, RootState } from "../redux/store"
 import { useSelector } from "react-redux"

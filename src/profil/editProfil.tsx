@@ -1,4 +1,4 @@
-import "../../public/assets/css/profil/editProfil.scss"
+import "../assets/css/profil/editProfil.scss"
 import { APP_URL, Images } from "../../process.env"
 import { useDispatch } from "react-redux"
 import { AppDispatch, RootState } from "../redux/store"

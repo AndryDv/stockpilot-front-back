@@ -1,6 +1,6 @@
 import React, { useEffect, useRef, useState } from "react"
 import { Icon } from "@iconify/react"
-import "../../public/assets/css/product/addArticles.scss"
+import "../assets/css/product/addArticles.scss"
 import { Images } from "../../process.env"
 import { useSelector } from "react-redux"
 import { useDispatch } from "react-redux"

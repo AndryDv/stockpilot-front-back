@@ -1,7 +1,7 @@
 import React, { useEffect } from "react"
 import { Icon } from "@iconify/react"
 import ReactDOM from "react-dom"
-import "../../public/assets/css/product/addCategorie.scss"
+import "../assets/css/product/addCategorie.scss"
 import { useDispatch } from "react-redux"
 import { useSelector } from "react-redux"
 import { AppDispatch, RootState } from "../redux/store"

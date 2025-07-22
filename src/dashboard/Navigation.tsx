@@ -1,5 +1,5 @@
 import React from "react"
-import "../../public/assets/css/navigation/navigation.scss"
+import "../assets/css/navigation/navigation.scss"
 import { Link } from "react-router-dom"
 import { jwtDecode } from "jwt-decode"
 

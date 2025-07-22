@@ -1,5 +1,5 @@
 import { Icon } from "@iconify/react"
-import "../../public/assets/css/product/addCategorie.scss"
+import "../assets/css/product/addCategorie.scss"
 
 const AddCategorie = () => {
     return (

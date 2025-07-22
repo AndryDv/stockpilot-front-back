@@ -1,5 +1,5 @@
 import React from "react"
-import "../../public/assets/css/accueil/contentStat.scss"
+import "../assets/css/accueil/contentStat.scss"
 
 type dataType = {
     nbClient: number

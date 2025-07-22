@@ -1,6 +1,6 @@
 import React from "react"
 import { useDispatch } from "react-redux"
-import "../../public/assets/css/modal/modalDelete.scss"
+import "../assets/css/modal/modalDelete.scss"
 import { useSelector } from "react-redux"
 import { setModalDelete } from "../redux/slice/modalSlice"
 import { AppDispatch, RootState } from "../redux/store"

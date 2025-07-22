@@ -1,6 +1,6 @@
 import React, { ChangeEvent, useEffect } from "react"
 import { Icon } from "@iconify/react"
-import "../../public/assets/css/product/produit.scss"
+import "../assets/css/product/produit.scss"
 import { Link, NavLink, Outlet, useLocation } from "react-router-dom"
 import { useDispatch } from "react-redux"
 import { setAddArticle } from "../redux/slice/articleSlice"

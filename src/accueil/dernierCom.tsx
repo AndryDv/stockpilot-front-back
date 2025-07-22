@@ -1,5 +1,5 @@
 import React from "react"
-import "../../public/assets/css/accueil/dernierCom.scss"
+import "../assets/css/accueil/dernierCom.scss"
 import { setModalDelete } from "../redux/slice/modalSlice"
 import { useDispatch } from "react-redux"
 import { AppDispatch } from "../redux/store"

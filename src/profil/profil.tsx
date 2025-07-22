@@ -1,6 +1,6 @@
 import React, { useEffect } from "react"
 import { APP_URL, Images } from "../../process.env"
-import "../../public/assets/css/profil/profil.scss"
+import "../assets/css/profil/profil.scss"
 import { Link, useParams } from "react-router-dom"
 import { useDispatch } from "react-redux"
 import { AppDispatch, RootState } from "../redux/store"

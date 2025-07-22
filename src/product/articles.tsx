@@ -1,6 +1,6 @@
 import { useDispatch } from "react-redux"
 import { APP_URL, Images } from "../../process.env"
-import "../../public/assets/css/product/articles.scss"
+import "../assets/css/product/articles.scss"
 import { Icon } from "@iconify/react"
 import { useSelector } from "react-redux"
 import { deleteArticle, findAllArticle } from "../redux/asyncThunk/articleThunk"

@@ -1,4 +1,4 @@
-import "../../public/assets/css/profil/headProfil.scss"
+import "../assets/css/profil/headProfil.scss"
 import { Link, useLocation } from "react-router-dom"
 
 const HeadProfil = () => {

@@ -1,5 +1,5 @@
 import React from "react";
-import "../../public/assets/css/dashboard/dashboard.scss"
+import "../assets/css/dashboard/dashboard.scss"
 import { Link, Outlet, Route, Routes } from 'react-router-dom';
 import Navigation from "./Navigation";
 import Header from "../Header/Header";

@@ -1,4 +1,4 @@
-import "../../public/assets/css/pagination/paginationList.scss"
+import "../assets/css/pagination/paginationList.scss"
 import { useEffect, useState } from "react"
 import ReactPaginate from "react-paginate"
 import ArrowLeft3 from "../assets/icon/arrowRight3"

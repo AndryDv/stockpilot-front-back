@@ -1,4 +1,4 @@
-import "../../public/assets/css/auth/login.scss"
+import "../assets/css/auth/login.scss"
 import { useDispatch } from "react-redux"
 import { AppDispatch, RootState } from "../redux/store"
 import { useSelector } from "react-redux"
